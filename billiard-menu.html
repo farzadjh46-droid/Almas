@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>منو با تم بیلیارد</title>
+  <style>
+    body {
+      background: #184d27;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      background: #246d3c;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px #0004;
+      margin: 40px auto;
+      padding: 0;
+      max-width: 600px;
+    }
+    .menu li {
+      list-style: none;
+      margin: 0 24px;
+      position: relative;
+    }
+    .menu a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      padding: 12px 0;
+      transition: color 0.2s;
+    }
+    .menu a:hover {
+      color: #ffd700;
+    }
+    .billiard-ball {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      margin-left: 8px;
+      display: inline-block;
+      border: 2px solid #fff;
+      box-shadow: 0 1px 4px #0003;
+      font-weight: bold;
+      font-size: 1rem;
+      text-align: center;
+      line-height: 22px;
+    }
+    .ball-home { background: #e91c23; color: #fff; }
+    .ball-about { background: #fff; color: #222; }
+    .ball-contact { background: #ffd700; color: #222; }
+  </style>
+</head>
+<body>
+  <ul class="menu">
+    <li>
+      <a href="#home">
+        <span class="billiard-ball ball-home">3</span>
+        خانه
+      </a>
+    </li>
+    <li>
+      <a href="#about">
+        <span class="billiard-ball ball-about">C</span>
+        درباره ما
+      </a>
+    </li>
+    <li>
+      <a href="#contact">
+        <span class="billiard-ball ball-contact">1</span>
+        تماس با ما
+      </a>
+    </li>
+  </ul>
+</body>
+  </html>
